@@ -1,0 +1,57 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft Ambient Wave Glow -->
+    <path
+        android:pathData="M25,40 C32,30 76,30 83,40"
+        android:strokeWidth="10"
+        android:strokeColor="#330066FF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Wave 3 (Outer - Crisp White) -->
+    <path
+        android:pathData="M25,40 C32,30 76,30 83,40"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Wave 2 (Middle - Vibrant Sky) -->
+    <path
+        android:pathData="M34,50 C39,43 69,43 74,50"
+        android:strokeWidth="4.2"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Wave 1 (Inner - Electric Cyan) -->
+    <path
+        android:pathData="M43,60 C46,55 62,55 65,60"
+        android:strokeWidth="3.6"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Outer Pulse Ring around Beacon -->
+    <path
+        android:pathData="M54,69m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#6600E5FF"
+        android:fillColor="#00000000" />
+
+    <!-- Central Signal Beacon Node -->
+    <path
+        android:pathData="M54,69m-4.5,0a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0"
+        android:fillColor="#00E5FF" />
+
+    <!-- Inner Core Dot -->
+    <path
+        android:pathData="M54,69m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0"
+        android:fillColor="#FFFFFF" />
+
+</vector>
